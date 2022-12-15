@@ -10,3 +10,5 @@ The sheet is here: https://docs.google.com/spreadsheets/d/1IgoWZeZHfJY1n93O60flT
 4. **(Jeeyoung)** Product Comparison: Three products that user chose will displayed in one page to make it easier to compare.
 5. Rating Product: All products can be rated. And the products with highest ratings will displayed on the top of the index page.
 6. Free Trial: Able to check which products sent to users and track the dates.
+
+And security processes!
